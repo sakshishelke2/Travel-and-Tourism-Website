@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pune Tourism - Discover the Cultural Capital of Maharashtra</title>
+    <meta name="description" content="Explore Pune's historic forts, sacred temples, and modern attractions. Your complete guide to Pune tourism destinations, festivals, and travel tips.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container flex items-center justify-between">
+            <div class="nav-brand">
+                <h2>Pune Tourism</h2>
+            </div>
+            <div class="nav-links" id="navLinks">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#destinations" class="nav-link">Destinations</a>
+                <a href="#travel-tips" class="nav-link">Travel Tips</a>
+                <a href="#festivals" class="nav-link">Festivals</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-controls">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light mode">
+                    <span class="theme-icon light-icon">☀️</span>
+                    <span class="theme-icon dark-icon">🌙</span>
+                </button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle mobile menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Discover Pune</h1>
+            <p class="hero-subtitle">The Cultural Capital of Maharashtra</p>
+            <p class="hero-description">Explore Historic Forts, Sacred Temples, and Modern Attractions</p>
+            <button class="btn btn--primary btn--lg hero-cta" onclick="scrollToSection('destinations')">
+                Explore Destinations
+            </button>
+        </div>
+    </section>
+
+    <!-- Destinations Section -->
+    <section class="section destinations-section" id="destinations">
+        <div class="container">
+            <h2 class="section-title">Popular Destinations</h2>
+            <p class="section-subtitle">Discover the best places to visit in Pune</p>
+            
+            <!-- Search and Filter Controls -->
+            <div class="filter-controls">
+                <div class="search-container">
+                    <input type="text" id="searchInput" class="form-control search-input" placeholder="Search destinations..." aria-label="Search destinations">
+                    <span class="search-icon">🔍</span>
+                </div>
+                <div class="controls-row">
+                    <div class="category-filters">
+                        <button class="filter-btn active" data-category="All">All</button>
+                        <button class="filter-btn" data-category="Historical Sites">Historical Sites</button>
+                        <button class="filter-btn" data-category="Religious Places">Religious Places</button>
+                        <button class="filter-btn" data-category="Parks & Gardens">Parks & Gardens</button>
+                        <button class="filter-btn" data-category="Museums">Museums</button>
+                        <button class="filter-btn" data-category="Adventure & Nature">Adventure & Nature</button>
+                    </div>
+                    <div class="sort-container">
+                        <select id="sortSelect" class="form-control sort-select" aria-label="Sort destinations">
+                            <option value="default">Sort by...</option>
+                            <option value="name-asc">Name A-Z</option>
+                            <option value="name-desc">Name Z-A</option>
+                            <option value="fee-asc">Entry Fee Low-High</option>
+                            <option value="fee-desc">Entry Fee High-Low</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Destinations Grid -->
+            <div class="destinations-grid" id="destinationsGrid">
+                <!-- Destinations will be dynamically loaded here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Travel Tips Section -->
+    <section class="section travel-tips-section" id="travel-tips">
+        <div class="container">
+            <h2 class="section-title">Travel Tips</h2>
+            <p class="section-subtitle">Make your Pune visit memorable with these essential tips</p>
+            <div class="tips-grid">
+                <div class="tip-card">
+                    <div class="tip-icon">🌡️</div>
+                    <p>Best time to visit Pune is October to March for pleasant weather</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">🚌</div>
+                    <p>Use public transport like buses and auto-rickshaws for local travel</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">🍽️</div>
+                    <p>Try local specialties like Puneri Misal, Vada Pav, and Mastani</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">💧</div>
+                    <p>Carry water bottle and sun protection during summer visits</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">🏨</div>
+                    <p>Book accommodation in advance during festival seasons</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">🙏</div>
+                    <p>Respect local customs and traditions at religious places</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Festivals Section -->
+    <section class="section festivals-section" id="festivals">
+        <div class="container">
+            <h2 class="section-title">Festivals in Pune</h2>
+            <p class="section-subtitle">Experience the vibrant cultural celebrations</p>
+            <div class="festivals-grid">
+                <div class="festival-card">
+                    <div class="festival-header">
+                        <h3>Ganesh Chaturthi</h3>
+                        <span class="festival-time">August/September</span>
+                    </div>
+                    <p>Grand celebration with elaborate Ganpati pandals across the city</p>
+                </div>
+                <div class="festival-card">
+                    <div class="festival-header">
+                        <h3>Gudi Padwa</h3>
+                        <span class="festival-time">March/April</span>
+                    </div>
+                    <p>Marathi New Year celebration with traditional decorations</p>
+                </div>
+                <div class="festival-card">
+                    <div class="festival-header">
+                        <h3>Sawai Gandharva Music Festival</h3>
+                        <span class="festival-time">December</span>
+                    </div>
+                    <p>Classical music festival attracting renowned artists</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Contact Information</h3>
+                    <p>📍 Pune, Maharashtra, India</p>
+                    <p>📧 info@punetourism.com</p>
+                    <p>📞 +91 20 1234 5678</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <a href="#home">Home</a>
+                    <a href="#destinations">Destinations</a>
+                    <a href="#travel-tips">Travel Tips</a>
+                    <a href="#festivals">Festivals</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#" target="_blank">Facebook</a>
+                        <a href="#" target="_blank">Instagram</a>
+                        <a href="#" target="_blank">Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Pune Tourism. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        ↑
+    </button>
+
+    <!-- Destination Detail Modal -->
+    <div class="modal hidden" id="destinationModal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modalTitle"></h2>
+                <button class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div id="modalContent"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
